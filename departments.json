@@ -1,0 +1,80 @@
+[
+  {
+    "id": "water_sanitation",
+    "name_en": "Water & Sanitation Agency (WASA)",
+    "name_ur": "واٹر اینڈ سینیٹیشن ایجنسی (واسا)",
+    "categories_handled": [
+      "Water Supply",
+      "Sewerage & Drainage",
+      "Contaminated Water",
+      "Burst Pipeline"
+    ],
+    "escalation_level_2": "Managing Director / District Civic Cell",
+    "contact": "demo contact — WASA Helpline 1334 (demo contact)"
+  },
+  {
+    "id": "electricity_distribution",
+    "name_en": "Electricity Distribution (DISCO / WAPDA)",
+    "name_ur": "بجلی کی تقسیم کار کمپنی (ڈیسکو / واپڈا)",
+    "categories_handled": [
+      "Power Outage",
+      "Faulty Transformer",
+      "Exposed Wiring",
+      "Meter & Billing Fault"
+    ],
+    "escalation_level_2": "Superintending Engineer (SE) Operations",
+    "contact": "demo contact — Power Helpline 118 (demo contact)"
+  },
+  {
+    "id": "municipal_waste",
+    "name_en": "Municipal Sanitation & Solid Waste",
+    "name_ur": "میونسپل صفائی و سالڈ ویسٹ مینجمنٹ",
+    "categories_handled": [
+      "Garbage Collection",
+      "Overflowing Dumpster",
+      "Street Sweeping",
+      "Illegal Dumping"
+    ],
+    "escalation_level_2": "Chief Officer Municipal Corporation",
+    "contact": "demo contact — Sanitation Helpline 1139 (demo contact)"
+  },
+  {
+    "id": "roads_streets",
+    "name_en": "Roads, Streets & Public Works",
+    "name_ur": "سڑکیں، گلیاں اور تعمیرات عامہ",
+    "categories_handled": [
+      "Potholes & Damaged Road",
+      "Missing Manhole Cover",
+      "Broken Streetlights",
+      "Footpath Obstruction"
+    ],
+    "escalation_level_2": "Director Engineering / Metropolitan Corporation",
+    "contact": "demo contact — Works Desk 051-000-0000 (demo contact)"
+  },
+  {
+    "id": "traffic_police",
+    "name_en": "City Traffic Police",
+    "name_ur": "سٹی ٹریفک پولیس",
+    "categories_handled": [
+      "Faulty Traffic Signal",
+      "Severe Congestion",
+      "Illegal Parking",
+      "Roadway Hazard"
+    ],
+    "escalation_level_2": "Chief Traffic Officer (CTO)",
+    "contact": "demo contact — Traffic Helpline 1915 (demo contact)"
+  },
+  {
+    "id": "local_police",
+    "name_en": "Local Police & Citizen Safety",
+    "name_ur": "مقامی پولیس اور شہری تحفظ",
+    "categories_handled": [
+      "Neighborhood Safety",
+      "Noise & Disturbance",
+      "Public Nuisance",
+      "Community Patrol Request"
+    ],
+    "escalation_level_2": "Superintendent of Police (SP) Complaints Cell",
+    "contact": "demo contact — Police Emergency 15 (demo contact)"
+  }
+]

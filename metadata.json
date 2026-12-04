@@ -1,0 +1,6 @@
+{
+  "name": "Awaaz — Civic Complaint Assistant",
+  "description": "Your voice, turned into action. A bilingual Urdu and English civic complaint assistant for neighborhoods across Pakistan.",
+  "requestFramePermissions": ["microphone", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

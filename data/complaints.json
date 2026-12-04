@@ -1,0 +1,238 @@
+[
+  {
+    "id": "AWZ-20261203-1042",
+    "reference_no": "AWZ-20261203-1042",
+    "created_at": "2026-12-03T08:15:00.000Z",
+    "language": "ur",
+    "transcript": "گلبرگ سوم بلاک بی میں گزشتہ تین دن سے پینے کا پانی گندا اور بدبودار آ رہا ہے، اور گلی نمبر 4 کا مین ہول بھی کھلا پڑا ہے۔",
+    "summary_en": "Contaminated drinking water supply for three days and an uncovered manhole on Street 4 in Gulberg III, Block B.",
+    "summary_ur": "گلبرگ سوم بلاک بی میں تین دن سے آلودہ پانی کی فراہمی اور گلی نمبر 4 میں کھلے مین ہول کی شکایت۔",
+    "category": "water_supply",
+    "urgency": 3,
+    "safety_flag": false,
+    "location_hint": "Block B, Street 4",
+    "missing_info": [
+      "Approximate number of affected households"
+    ],
+    "followup_resolved": true,
+    "safety_acknowledged": true,
+    "area": "Gulberg III, Lahore",
+    "evidence": [],
+    "department_id": "water_sanitation",
+    "processing_ms": 8000,
+    "prepared_seconds": 8,
+    "routing": {
+      "department_id": "water_sanitation",
+      "reason": "WASA handles contaminated drinking water supply and open sewerage manholes.",
+      "alternative_id": "roads_streets",
+      "ambiguous": false
+    },
+    "drafting": {
+      "reference_no": "AWZ-20261203-1042",
+      "subject_en": "Contaminated Drinking Water and Open Manhole in Gulberg III, Block B",
+      "body_en": "Reference: AWZ-20261203-1042 | Date: 2026-12-03 | Area: Gulberg III, Lahore\n\nTo the Water & Sanitation Agency (WASA),\n\nRespected Sir/Madam,\n\nFor the past three days, drinking water in Gulberg III, Block B has been dirty and foul-smelling. In addition, a manhole on Street 4 has been left open.\n\nWe respectfully request an urgent inspection of the water line to restore clean water and immediate placement of a cover on the open manhole.\n\nRespectfully,\nResident, Gulberg III, Lahore",
+      "subject_ur": "گلبرگ سوم بلاک بی میں آلودہ پانی اور کھلے مین ہول کی شکایت",
+      "body_ur": "حوالہ نمبر: AWZ-20261203-1042 | تاریخ: 2026-12-03 | علاقہ: گلبرگ سوم، لاہور\n\nبخدمت واٹر اینڈ سینیٹیشن ایجنسی (واسا)،\n\nجناب عالی،\n\nگلبرگ سوم بلاک بی میں گزشتہ تین دن سے پینے کا پانی گندا اور بدبودار آ رہا ہے اور گلی نمبر 4 میں مین ہول بھی کھلا پڑا ہے۔\n\nگزارش ہے کہ پانی کی لائن کا فوری معائنہ کر کے صاف پانی بحال کیا جائے اور کھلے مین ہول پر ڈھکن لگایا جائے۔\n\nوالسلام،\nرہائشی، گلبرگ سوم، لاہور"
+    },
+    "draft_en": "Reference: AWZ-20261203-1042 | Date: 2026-12-03 | Area: Gulberg III, Lahore\n\nTo the Water & Sanitation Agency (WASA),\n\nRespected Sir/Madam,\n\nFor the past three days, drinking water in Gulberg III, Block B has been dirty and foul-smelling. In addition, a manhole on Street 4 has been left open.\n\nWe respectfully request an urgent inspection of the water line to restore clean water and immediate placement of a cover on the open manhole.\n\nRespectfully,\nResident, Gulberg III, Lahore",
+    "draft_ur": "حوالہ نمبر: AWZ-20261203-1042 | تاریخ: 2026-12-03 | علاقہ: گلبرگ سوم، لاہور\n\nبخدمت واٹر اینڈ سینیٹیشن ایجنسی (واسا)،\n\nجناب عالی،\n\nگلبرگ سوم بلاک بی میں گزشتہ تین دن سے پینے کا پانی گندا اور بدبودار آ رہا ہے اور گلی نمبر 4 میں مین ہول بھی کھلا پڑا ہے۔\n\nگزارش ہے کہ پانی کی لائن کا فوری معائنہ کر کے صاف پانی بحال کیا جائے اور کھلے مین ہول پر ڈھکن لگایا جائے۔\n\nوالسلام،\nرہائشی، گلبرگ سوم، لاہور",
+    "critic_verdict": "Demo seed record: Ready for citizen review.",
+    "status": "draft",
+    "timeline": [
+      {
+        "ts": "2026-12-03T08:15:00.000Z",
+        "event": "Complaint recorded in Urdu"
+      },
+      {
+        "ts": "2026-12-03T08:15:08.000Z",
+        "event": "Draft generated for Water & Sanitation Agency (WASA)"
+      }
+    ],
+    "trace": [
+      {
+        "agent": "Intake",
+        "status": "done",
+        "flagged": false,
+        "message": "Intake Agent: captured Urdu complaint (clear audio)",
+        "data": {
+          "language": "ur",
+          "audio_quality": "clear"
+        },
+        "ts": "2026-12-03T08:15:02.000Z"
+      },
+      {
+        "agent": "Triage",
+        "status": "done",
+        "flagged": false,
+        "message": "Triage Agent: water supply problem, urgency 3",
+        "data": {
+          "category": "water_supply",
+          "urgency": 3,
+          "safety_flag": false,
+          "confidence": 0.92
+        },
+        "ts": "2026-12-03T08:15:04.000Z"
+      },
+      {
+        "agent": "Evidence",
+        "status": "skipped",
+        "flagged": false,
+        "message": "Evidence Agent: no photo uploaded, step skipped",
+        "data": null,
+        "ts": "2026-12-03T08:15:05.000Z"
+      },
+      {
+        "agent": "Routing",
+        "status": "done",
+        "flagged": false,
+        "message": "Routing Agent: assigned to Water & Sanitation Agency (WASA)",
+        "data": {
+          "department_id": "water_sanitation",
+          "ambiguous": false
+        },
+        "ts": "2026-12-03T08:15:06.000Z"
+      },
+      {
+        "agent": "Drafting",
+        "status": "done",
+        "flagged": false,
+        "message": "Drafting Agent: Urdu and English letters prepared (AWZ-20261203-1042)",
+        "data": {
+          "reference_no": "AWZ-20261203-1042"
+        },
+        "ts": "2026-12-03T08:15:08.000Z"
+      },
+      {
+        "agent": "Critic",
+        "status": "done",
+        "flagged": false,
+        "message": "Critic Agent: passed all checks — factual, bilingual, respectful",
+        "data": {
+          "round": 1,
+          "verdict": "pass",
+          "issues": []
+        },
+        "ts": "2026-12-03T08:15:08.000Z"
+      }
+    ]
+  },
+  {
+    "id": "AWZ-20261202-1039",
+    "reference_no": "AWZ-20261202-1039",
+    "created_at": "2026-12-02T14:20:00.000Z",
+    "language": "en",
+    "transcript": "The pole-mounted transformer near F-10 Markaz parking lane has been sparking since morning and voltage keeps fluctuating.",
+    "summary_en": "Sparking electrical transformer and severe voltage fluctuations near F-10 Markaz parking lane.",
+    "summary_ur": "ایف ٹین مرکز پارکنگ کے قریب ٹرانسفارمر میں چنگاریاں نکلنے اور وولٹیج کے اتار چڑھاؤ کی شکایت۔",
+    "category": "electricity",
+    "urgency": 4,
+    "safety_flag": true,
+    "location_hint": "Near F-10 Markaz parking lane",
+    "missing_info": [],
+    "followup_resolved": true,
+    "safety_acknowledged": true,
+    "area": "F-10 Markaz, Islamabad",
+    "evidence": [],
+    "department_id": "electricity_distribution",
+    "processing_ms": 9000,
+    "prepared_seconds": 9,
+    "routing": {
+      "department_id": "electricity_distribution",
+      "reason": "Electricity Distribution handles faulty transformers and electrical line hazards.",
+      "alternative_id": null,
+      "ambiguous": false
+    },
+    "drafting": {
+      "reference_no": "AWZ-20261202-1039",
+      "subject_en": "Sparking Transformer Near F-10 Markaz Parking Lane",
+      "body_en": "Reference: AWZ-20261202-1039 | Date: 2026-12-02 | Area: F-10 Markaz, Islamabad\n\nTo Electricity Distribution (DISCO / WAPDA),\n\nRespected Sir/Madam,\n\nSince this morning, the pole-mounted transformer near the F-10 Markaz parking lane has been sparking and voltage has been fluctuating.\n\nPlease dispatch a technical team promptly to inspect and repair the transformer.\n\nRespectfully,\nResident, F-10 Markaz, Islamabad",
+      "subject_ur": "ایف ٹین مرکز پارکنگ لین کے قریب ٹرانسفارمر میں چنگاریوں کی شکایت",
+      "body_ur": "حوالہ نمبر: AWZ-20261202-1039 | تاریخ: 2026-12-02 | علاقہ: ایف ٹین مرکز، اسلام آباد\n\nبخدمت بجلی کی تقسیم کار کمپنی (ڈیسکو / واپڈا)،\n\nجناب عالی،\n\nآج صبح سے ایف ٹین مرکز پارکنگ لین کے قریب کھمبے پر نصب ٹرانسفارمر سے چنگاریاں نکل رہی ہیں اور وولٹیج میں مسلسل اتار چڑھاؤ ہو رہا ہے۔\n\nگزارش ہے کہ فوری طور پر تکنیکی عملہ بھیج کر ٹرانسفارمر کا معائنہ اور مرمت کرائی جائے۔\n\nوالسلام،\nرہائشی، ایف ٹین مرکز، اسلام آباد"
+    },
+    "draft_en": "Reference: AWZ-20261202-1039 | Date: 2026-12-02 | Area: F-10 Markaz, Islamabad\n\nTo Electricity Distribution (DISCO / WAPDA),\n\nRespected Sir/Madam,\n\nSince this morning, the pole-mounted transformer near the F-10 Markaz parking lane has been sparking and voltage has been fluctuating.\n\nPlease dispatch a technical team promptly to inspect and repair the transformer.\n\nRespectfully,\nResident, F-10 Markaz, Islamabad",
+    "draft_ur": "حوالہ نمبر: AWZ-20261202-1039 | تاریخ: 2026-12-02 | علاقہ: ایف ٹین مرکز، اسلام آباد\n\nبخدمت بجلی کی تقسیم کار کمپنی (ڈیسکو / واپڈا)،\n\nجناب عالی،\n\nآج صبح سے ایف ٹین مرکز پارکنگ لین کے قریب کھمبے پر نصب ٹرانسفارمر سے چنگاریاں نکل رہی ہیں اور وولٹیج میں مسلسل اتار چڑھاؤ ہو رہا ہے۔\n\nگزارش ہے کہ فوری طور پر تکنیکی عملہ بھیج کر ٹرانسفارمر کا معائنہ اور مرمت کرائی جائے۔\n\nوالسلام،\nرہائشی، ایف ٹین مرکز، اسلام آباد",
+    "critic_verdict": "Demo seed record: Approved and simulated dispatch sent.",
+    "status": "sent_simulated",
+    "timeline": [
+      {
+        "ts": "2026-12-02T14:20:00.000Z",
+        "event": "Complaint recorded in English"
+      },
+      {
+        "ts": "2026-12-02T14:22:00.000Z",
+        "event": "Approved by citizen"
+      },
+      {
+        "ts": "2026-12-02T14:23:00.000Z",
+        "event": "Simulated dispatch sent to Electricity Distribution"
+      }
+    ],
+    "trace": [
+      {
+        "agent": "Intake",
+        "status": "done",
+        "flagged": false,
+        "message": "Intake Agent: captured English complaint (clear audio)",
+        "data": {
+          "language": "en",
+          "audio_quality": "clear"
+        },
+        "ts": "2026-12-02T14:20:03.000Z"
+      },
+      {
+        "agent": "Triage",
+        "status": "warning",
+        "flagged": true,
+        "message": "Triage Agent: electricity problem, urgency 4 — safety risk flagged",
+        "data": {
+          "category": "electricity",
+          "urgency": 4,
+          "safety_flag": true,
+          "confidence": 0.96
+        },
+        "ts": "2026-12-02T14:20:05.000Z"
+      },
+      {
+        "agent": "Evidence",
+        "status": "skipped",
+        "flagged": false,
+        "message": "Evidence Agent: no photo uploaded, step skipped",
+        "data": null,
+        "ts": "2026-12-02T14:20:06.000Z"
+      },
+      {
+        "agent": "Routing",
+        "status": "done",
+        "flagged": false,
+        "message": "Routing Agent: assigned to Electricity Distribution (DISCO / WAPDA)",
+        "data": {
+          "department_id": "electricity_distribution",
+          "ambiguous": false
+        },
+        "ts": "2026-12-02T14:20:07.000Z"
+      },
+      {
+        "agent": "Drafting",
+        "status": "done",
+        "flagged": false,
+        "message": "Drafting Agent: Urdu and English safety letters prepared (AWZ-20261202-1039)",
+        "data": {
+          "reference_no": "AWZ-20261202-1039"
+        },
+        "ts": "2026-12-02T14:20:08.000Z"
+      },
+      {
+        "agent": "Critic",
+        "status": "done",
+        "flagged": false,
+        "message": "Critic Agent: passed all checks — factual, bilingual, respectful",
+        "data": {
+          "round": 1,
+          "verdict": "pass",
+          "issues": []
+        },
+        "ts": "2026-12-02T14:20:09.000Z"
+      }
+    ]
+  }
+]
